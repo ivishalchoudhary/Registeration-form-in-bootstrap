@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <title>Registration Form</title>
+</head>
+
+<body>
+    <div class="container bg-light">
+        <div class="row">
+            <div class="col-6">
+                <p class="h3 text-center text-primary">Registration Form</p>
+            
+            <div class="col-10">
+                <form action="" class="mb-6">
+                    <div class="mb-3">
+                        <label for="fname" class="form-label fw-bold">First Name</label>
+                        <input type="text" name="fname" id="fname" class="form-control"
+                            placeholder="Enter your First Name" required>
+                    </div>
+
+
+                    <div class="mb-3">
+                        <label for="lname" class="form-label fw-bold">Last Name</label>
+                        <input type="text" name="lname" id="lname" class="form-control"
+                            placeholder="Enter your Last Name" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="Uname" class="form-label fw-bold">User Name</label>
+                        <input type="text" name="Uname" id="Uname" class="form-control"
+                            placeholder="Enter your User Name" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="pass" class="form-label fw-bold">Password</label>
+                        <input type="password" name="pass" id="pass" class="form-control"
+                            placeholder="Enter Password" required>
+                    </div>
+                    <span class="from-text">
+                        password must contain one special Char
+                    </span>
+                    <div class="mb-3">
+                        <label for="email" class="form-label fw-bold">Email ID</label>
+                        <input type="email" name="email" id="email" class="form-control" placeholder="Example@gamil.com"
+                            required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="Resume" class="form-label fw-bold">Upload Resume</label>
+                        <input type="file" name="Resume" id="Resume" class="form-control"
+                            placeholder="Upload your Resume" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="gender" class="form-label fw-bold ">Gender</label>
+                        <br>
+                        <input type="radio" name="gen" id="gender" class="form-check-input">
+                        <label for="gender" class="form-check-label">Male</label>
+                        <br>
+
+                        <input type="radio" name="gen" id="gender" class="form-check-input">
+                        <label for="gender" class="form-check-label">FeMale</label>
+                        <br>
+
+                        <input type="radio" name="gen" id="gender" class="form-check-input">
+                        <label for="gender" class="form-check-label">Trans</label>
+                    </div>
+
+
+                    <div class="mb-3">
+                        <label for="Skill" class="from-label fw-bold">Skill</label><br>
+                        <input type="checkbox" name="skill" id="skill" class="form-check-input">Java
+                        <input type="checkbox" name="skill" id="skill" class="form-check-input">Python
+                        <input type="checkbox" name="skill" id="skill" class="form-check-input">C++
+                        <input type="checkbox" name="skill" id="skill" class="form-check-input">JavaScript
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="city" class="form-label fw-bold">City</label>
+                        <select name="city" id="city" class="form-select">
+
+                            <option value="Select">Select</option>
+                            <option value="Pune">Pune</option>
+                            <option value="Noida">Noida</option>
+                            <option value="Hyderabad">Hyderabad</option>
+                            <option value="Gurugram">Gurugram</option>
+                        </select>
+                    </div>
+                    <div class="d-grid">
+                        <button class="btn btn-primary" type="submit">Submit Form</button>
+                    </div>
+                    <div class="d-grid">
+                        <button class="btn btn-danger" type="submit">Cancel Form</button>
+                    </div>
+                </form>
+            </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
